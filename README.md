@@ -4,7 +4,7 @@ Generates a shader animation on the CPU and writes the raw bytes for each frame 
 
 I saw Tsoding do this [on YouTube](https://www.youtube.com/watch?v=xNX9H_ZkfNE).
 
-![alt text](docs/screenshot.png)
+![shader output](docs/screenshot.png "Shader Output")
 
 If you watch the video, Tsoding has to write all of the GLSL code by hand. The joy of using Odin for this is that Odin comes with [GLSL math](https://pkg.odin-lang.org/core/math/linalg/glsl/) in the core library! Odin is underappreciated.
 
